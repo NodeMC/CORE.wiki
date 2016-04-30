@@ -1,0 +1,1 @@
+# Trusted NodeMC v5+ plugins
